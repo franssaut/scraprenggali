@@ -1,8 +1,8 @@
 // Data Otomatis Hasil Scraping Renggali Group
 const RENGGALI_DATA = {
   "source_url": "https://sites.google.com/view/proyekrenggali/home",
-  "scraped_at": "2026-12-20 02:36:08",
-  "scraped_at_formatted": "20 December 2026, 02:36 WIB",
+  "scraped_at": "2026-12-20 08:49:08",
+  "scraped_at_formatted": "20 December 2026, 08:49 WIB",
   "total_projects": 18,
   "latest_updates": [
     {
@@ -119,7 +119,7 @@ const RENGGALI_DATA = {
       "project_name": "Renggali Residence",
       "location": "Tembesi",
       "project_url": "https://sites.google.com/view/renggaliresidence/home",
-      "image_url": "https://sites.google.com/sitesv-images-rt/APXyLQdIUeb9VFRnudRF83Ahgj9ebmUzZYapbIWf-9fa50GvAzxMEiP4eKnmQ8H7BWfXumz4fBGSZY7IUwnBGgjc5ecvXZSEfC0_Eka1uIvscxPy5gjKupLOWckoOb_IaRH8ZwiL4yctiZaoU8WpiSi3GaedLs1xs61OTnVOEq3rJOAZtMOkSHPWgbh7qrN0-EvfXVyi_A8SeodATrPTvgoXDSnVxFiiGnl1bmuGMDNUFoQ=w1280",
+      "image_url": "https://sites.google.com/sitesv-images-rt/APXyLQfMdUW1hK81KFIxl_odnMspo1p5xpj0AnO7kEF3_iHBahXnn2N0Ah1NhLbuiv5YpsvYqdkiM4BHSEnaptmisxoMGoRi8i8soJ6NqtcLuoxDs3tc6aOf0W-RC2DGtM238fsSiYG0dMbtwtRBAfFPPx4ge9Gl3i-kZ1E6b2YjFETKM7GfQjpWdfwsBFAvm_7rFoY9wrmMOWNzJUWJ0uEkKqTKTsm5gmFIHxQOTf7YiPI=w1280",
       "promo_summary": "PROMO TERBARU | Diskon | Gratis | : BPHTB, SHGB, AJB Dan 5% Saldo Bank | : Promo & Harga Bisa Berubah Sewaktu-waktu, Cek Sesering Mungkin! | 🟥= Free Dapur",
       "promo_details": [
         "PROMO TERBARU",
@@ -153,7 +153,7 @@ const RENGGALI_DATA = {
         {
           "title": "RENGGALI RESIDENCE",
           "video_id": "xbx9cvGuuL4",
-          "embed_url": "https://www.youtube.com/embed/xbx9cvGuuL4?embed_config=%7B%22enc%22:%22AR6je-kEmVnxpVkgWmKsWX8aCPWNyIMqhzdtLoFJgIeRom7HHwtnbfyg-HKJu5rOXxV_6E1rnkVfz1XO2g80oPFR4wIbTbm1nJbL4ooXN03L8F1Kn1UxDLA4IVDcnwGkf5nGZ9KijlqO_Eq72F_63mNefvk0-CPj4EtG-xDPIi6cZudSjVsw9L000Kv9BnW6K_vep6L0BxNKCCLLPC4IR8xsexO-0-SodOv5I-pA_UTnMoc7Ro0VCmcpWnj_LGFMVYIfcXnxr1sZkM5RH1scnpOf8Yr5lBqzB3vgQVgJScliTdjySnaCbjs5sWtoHQc8rn65LvSc3zQRAlAiMBHfuQoTpXgSZrJndqO2pNOgFD90rOE%3D%22%7D&enablejsapi=1&errorlinks=1&origin=https://sites.google.com&vl=1",
+          "embed_url": "https://www.youtube.com/embed/xbx9cvGuuL4?embed_config=%7B%22enc%22:%22AR6je-k0cWZwt1KiB3dqF0rpfI39_TeOpL2NgVqJP9u0fQwmHO6ZtR6ZJoHSdzc1emd-DU96MyU-xRFGOgAwGFBqj7xO8_Gl1eRulsTMbuLL_vtA798dYV1jXXlO-1WAt2-GRXYBnnke7zVa69LJ-Lxc5mQdYrX-SW_N-i0HqCp71Qi5%22%7D&enablejsapi=1&errorlinks=1&origin=https://sites.google.com&vl=1",
           "watch_url": "https://www.youtube.com/watch?v=xbx9cvGuuL4"
         }
       ],
@@ -188,7 +188,7 @@ const RENGGALI_DATA = {
       "project_name": "Taman Anugerah Residence",
       "location": "Tembesi",
       "project_url": "https://sites.google.com/view/tamananugerah/home",
-      "image_url": "https://sites.google.com/sitesv-images-rt/APXyLQcW_u3uTA6GeC62JsozbN7Mxh8WJgqu2dcxVNZVnTjVs1wTGUU-MoZHeNg1ggTalV_lCPr4oRu94l6QRPc_ZNBpTVsLROQtoKwP8j64I3i3pNv6sDg76ljhrphX79tdJ38jJECydAIvqErwpXTHX83O0j1Xv7FsPu-9vM5FICqdHV9MzneONBbze_bti09XQ6f-aTcPE4Lzzx_X53vFzOFu8TnWfI6gto6tQGb7=w1280",
+      "image_url": "https://sites.google.com/sitesv-images-rt/APXyLQfcONZyIxGk6Gd06r0E-sSbrVHvyMBfMUDcNVqA49EaJIyS8qdJwSuFpGxkkwB07SkfDfd4pn0h4zcX4H9G0-tdt8w0ExKkDsrN0xzBq4iZ36EFClNUGNep86OBYYSQqHng3hANDhnWLccQozvozqAiJepBafjRUObHL3y2-lPWgJ_rYoOVIl8iJCSxVyQOjqkabuVzIcgOSDwPbTDJcCXM8_ky0c6VExIfGWUh=w1280",
       "promo_summary": "PROMO TERBARU | Gratis | : BPHTB, SHGB, AJB Dan 4% Saldo Bank | : Promo & Harga Bisa Berubah Sewaktu-waktu, Cek Sesering Mungkin!",
       "promo_details": [
         "PROMO TERBARU",
@@ -220,7 +220,7 @@ const RENGGALI_DATA = {
         {
           "title": "TAMAN ANUGERAH",
           "video_id": "KwGkTkvNbdA",
-          "embed_url": "https://www.youtube.com/embed/KwGkTkvNbdA?embed_config=%7B%22enc%22:%22AR6je-k-FQ8_8hscPLIpzrVyzgyuzQ__R4fzyrEeUY5foiH_I3cYC-WcTA6MqEV0dfeLPTSEtW-dbrbO5ZzALnp8JpuW9TGMA_sBUusgjGVIzAx9mCHnfsqY-SOWedUFfb9KsPTqpCQnSB2kV4W5ofTU3HhFYsjSrpqCnT1oobYBUSHKyNYsTeBMzp1smncjdiLVsX_Q0A7uM2-pEFLpFwquEeuhm1PMKnumoNeAbPibMSmpzuPV6YVjNzmHiEOkEnyLojPFYw1XuEooBN66Ud5Ds5iNlmSY8_JZIapRgL-UUybcZMQATYDNWL4kVk7P6rKuXzH8nhHhU4HNQJKmZvTqStRffd7zh1r2J1PAG5q_h1A%3D%22%7D&enablejsapi=1&errorlinks=1&origin=https://sites.google.com&vl=1",
+          "embed_url": "https://www.youtube.com/embed/KwGkTkvNbdA?embed_config=%7B%22enc%22:%22AR6je-kIpT1a-A9w_oNwyORka5dqf-3aOHT_M_rBXba1udRkE0nOU4wFaExUt41k9HMPbi_zPTBkKt38i69kXKPmNIUBvLR2GRdEGw057fZPwGVJgzfUHDTQ50pwYNOPqNwr2EWRd69wExfCORu-CeVhZwlsqwyuBrKbX5nipsieQYIJ%22%7D&enablejsapi=1&errorlinks=1&origin=https://sites.google.com&vl=1",
           "watch_url": "https://www.youtube.com/watch?v=KwGkTkvNbdA"
         }
       ],
@@ -255,7 +255,7 @@ const RENGGALI_DATA = {
       "project_name": "Anugerah Renggali",
       "location": "Tembesi",
       "project_url": "https://sites.google.com/view/anugerahrenggali/home",
-      "image_url": "https://sites.google.com/sitesv-images-rt/APXyLQcL77jYUPufkC3gXxvNm_vEn0o-OFJrKfIrRoYTbujYdiYT8f67xtzfigxLg-myzUKDOCV8hw0mNijtbgEvxEyddKlguK42FF5AVBn7q2HFrL66gLLbHtQ3znkSCQ-ZBIbaH2Vocnn24oP9vFXtN52D44SKf8f3ch5KzNNNrk61rantPSZ4Gbesc6AmWVAcLqXKm0L0sYiDclC1Qe4AkuJs5kaPOaUuBjIX0DZ9sw4=w1280",
+      "image_url": "https://sites.google.com/sitesv-images-rt/APXyLQfYRYJoV_IAWnwKIyzYa5i3oS0u3XgykD6HUzfqmui8IrAfWJeeZMJlIp_UQ1oENBXbC_-25VYR5GHVCpjji2zG4k5pBffW2kp_kIBOZNpWZ4-_8dSVyVAD1ohMLslctfKz1VNcwW4n0jCqVtv5CfoBhlADmsBE7YoP2THb32TnUU2ZnEQO74lKFyEZr08BVbPynTT9jQ52I_JfJb6KQFTY88dLaY2zOjOxC4FE9xk=w1280",
       "promo_summary": "PROMO TERBARU | Diskon | Gratis | : SHGB, AJB Dan | : Promo & Harga Bisa Berubah Sewaktu-waktu, Cek Sesering Mungkin!",
       "promo_details": [
         "PROMO TERBARU",
@@ -288,7 +288,7 @@ const RENGGALI_DATA = {
         {
           "title": "ANUGERAH RENGGALI",
           "video_id": "8EF0oxWUfw8",
-          "embed_url": "https://www.youtube.com/embed/8EF0oxWUfw8?embed_config=%7B%22enc%22:%22AR6je-n6jmR3LctmmgUkhfuShkVLEVI8oy4qDtLL7t1GYgduQ9Ew4oq6NORTtPjk-u98B9nOA3n6ANgFR_aPXY4BxRUKokLvQX6Kjyn2ywsyhCkwqWsU2ux_gbxYrMCxy6a6FaHeifdvD3jjRzEU_HC6PMqobeYpKm5VK6wLSl9RncRI_hyCzH46Tdw0Ga19eyXZb4UAoe0ybVA5WTnXBDcXumDKNUp9l_SmmXduCJ03Vy_NRj0QumRuQwSbYwCViF4kM-DoHnd7Ce35f0o-h-wNdLU126v5ib4dmzQ0gIoeIdsIZrF-c_qF2-jFRRR6Lk5JlMqVO9kWJBQf-kEW8TP_N4xXv7UD_odFy1SqzxqVSos%3D%22%7D&enablejsapi=1&errorlinks=1&origin=https://sites.google.com&vl=1",
+          "embed_url": "https://www.youtube.com/embed/8EF0oxWUfw8?embed_config=%7B%22enc%22:%22AR6je-k09gZz7WmWV_4ctmkxu2Elqi6kSf5cNiutdqul2uiSHcjUh2UrSNlA1MUfdVTK_z8cI1SCKNnvnzgZO8IkMysKBj_0zO0vvd0Mkry0bYWEn1JUy1qF9G2YwsLQyNXCBwCEgQg0Aoqyje2NYI_nhbaCs2KQVQlzdwuWVtNlC62H%22%7D&enablejsapi=1&errorlinks=1&origin=https://sites.google.com&vl=1",
           "watch_url": "https://www.youtube.com/watch?v=8EF0oxWUfw8"
         }
       ],
@@ -321,7 +321,7 @@ const RENGGALI_DATA = {
       "project_name": "Ruko Taman Anugerah",
       "location": "Tembesi",
       "project_url": "https://sites.google.com/view/rukotamananugerah/home",
-      "image_url": "https://sites.google.com/sitesv-images-rt/APXyLQeSBI6TkwbdYRBRHDc6-WK_TeoGQziwvyuNvvGyhbw6xKEkIOMEVIjZvoqVfjjTgNiWauU1JY6WtZP096cvFw4MeONWTv6Ky2EuA0gQrzBYE6q4PY2aba4ZasBbiU-vBmklSzF319Nd-6ntfHOrHwCEv20UuXp9vhVLS7ys2sQfpoZ0HrV4iyq0jd1COBu6kQ-uUEy6PME6EkqbpYwLudmwchbxHJ0Z_Bjs_s8AxWQ=w1280",
+      "image_url": "https://sites.google.com/sitesv-images-rt/APXyLQeZ0n_4r414YiXiZ32IpBJQEo1uwZjFwNFWm_MB3QLn1I9r3WU8uqEwX0YvVgWvAPlafThozp7ath_GMgjywWWAIgHD8-bfwqavSkuu2RHBDoMOtkhYQhuwBaa7-H65agvM2pTOZffSY6lou8TEngj6t8vz8aXVKyDBUgPmZllSCYZ5N9xe7SKomtRhqp6qwkBMn0AcSj0Oy1NsyEzO5spEeAPs7s7aGOAn-0oYPfA=w1280",
       "promo_summary": "Promo Sesuai Price List | PROMO TERBARU",
       "promo_details": [
         "Promo Sesuai Price List",
@@ -377,7 +377,7 @@ const RENGGALI_DATA = {
       "project_name": "Cluster Ivory",
       "location": "Tembesi",
       "project_url": "https://sites.google.com/view/kotamandirirenggali/home",
-      "image_url": "https://sites.google.com/sitesv-images-rt/APXyLQfLzXhdFGkC5kZvsNb1dWCBYh-qSmoHKA2W9NG5IOMZJN6RvrQhVCT9U54ZUI7MuvbkvL50VtnLoJFy3twrguUL1hAjeTv1a1nzHeyBNZqwZ__yC-nw7vCjkIfvk4Djx3Q_w5zI8Vm1IMGSJLLJzY6UlsL4Mxb-G-V8pWVexk2FKdrDDqWNa_zei1aEY_xldw-RJNzATptBKouIpGq_Ascy21cIBa2osiqXqh53_VQ=w1280",
+      "image_url": "https://sites.google.com/sitesv-images-rt/APXyLQe0M8-X3FPj1iT3X1MvwoSmHb0gVM70_i8RKNd1Tb9hyiNHgYgdxcufuFOOejth7-6pcUJMa-V9T4PseYa5cIQkwTowRyztiU9SyE2mi0Jx_3bYESkdjJBFIIxFSVJym2Td-qPxAc2YMwj8-Uee4nZ7gllwj0PzsdO44JGO_J2RUZIIOnprnEbfCRGauwITC7hPNX9CQBMQ2oPOi-ZkZRtnDD3cV1D05ytCVOCIC8k=w1280",
       "promo_summary": "PROMO TERBARU | Diskon | Gratis | : SHGB, | AJB, | FREE DAPUR & RUANG MAKAN | : Promo & Harga Bisa Berubah Sewaktu-waktu, Cek Sesering Mungkin!",
       "promo_details": [
         "PROMO TERBARU",
@@ -412,7 +412,7 @@ const RENGGALI_DATA = {
         {
           "title": "PERUMAHAN KOTA MANDIRI RENGGALI",
           "video_id": "mPB-jegmXGM",
-          "embed_url": "https://www.youtube.com/embed/mPB-jegmXGM?embed_config=%7B%22enc%22:%22AR6je-kNtrOTnfCc1-RsQYPtxGUdSHC8wT3P0m8s2tfYcW2dXFnANIMh9e-AehjUc4kWWISiT0TVfbQRwf7ze-pNI9mbRIRFO6X_xQ8NhFrk0TgkUPjdF1JQeIWKGr1PciUQAwsdHzqsJWgaoskbO7rbGReruKLmdcQ8v075FTP9bcYW5XAPAJmUMSdUEKc8oK9j8s3NYl9_LckG6-j9c1HXas-aPhj335b4rG15k2QRwo7l5xBMMAhxwzE0MHW1y-BN8BoCzjxo2_ctQHdztV4x0aO-SDERNNWFloGTPVuaiyM9K3JMTLyJr1pz0aPcpId_jn2VTXUW6T5EYv2N7DQSLRIW2KJhnwgOUJKKkfdJEmg%3D%22%7D&enablejsapi=1&errorlinks=1&origin=https://sites.google.com&vl=1",
+          "embed_url": "https://www.youtube.com/embed/mPB-jegmXGM?embed_config=%7B%22enc%22:%22AR6je-li8zoEGk2UUPjw-5dW0MxlagWwowq0NjGh2CCAk5_IVZloEnkOiw25RwSiJPTj3Bh2P7wQ12vxxlM0XfisHIn3LzDiFnRj83LAJWyb5m8AlNk6M3dtM3j8OTRvl9o6oh5wdtZDodgj41CoVI_3Zun-N1MxTWyioX-mzrjpyNaR%22%7D&enablejsapi=1&errorlinks=1&origin=https://sites.google.com&vl=1",
           "watch_url": "https://www.youtube.com/watch?v=mPB-jegmXGM"
         }
       ],
@@ -447,7 +447,7 @@ const RENGGALI_DATA = {
       "project_name": "Kota Mandiri Renggali Maroon",
       "location": "Tembesi",
       "project_url": "https://sites.google.com/view/kmrmaroon/home",
-      "image_url": "https://sites.google.com/sitesv-images-rt/APXyLQdjn9LAf0m9eyjDnhyls95clD5WqbfWaEwpQuech9UsC_iZjMEJVJADupxZ4T51dW361aUbgrALzjcY8Re6txFUXzT02rZDQe_1IFZ_ELnhMvZFdmHjLHc060SQSen-mB8bjcYeVdM4DKGDsE9L8NZWAw4XYEEpfL2K9iajPe_T--56F7BC6IUfqM7iuDHF8yBxbuQmpqWeWWjY-Ho-igcYmEukPLI95_yyi4u7WRA=w1280",
+      "image_url": "https://sites.google.com/sitesv-images-rt/APXyLQcDebDZ2OF1L0JZNHpnPQMwuvcH8KqBdyZkuRQTc4HDPoRQ6YAZPVEZ14wU5_k8iyqCdlQ5rcAEPNEFf1zyk2I-QQbdryex1xq-6q2Jm6IEbQvzoYx4bw93ynXffP8ma9-xAyWDv0rPeT3p55Gx6F4Tc5qY8oCDsWh3MDCDALJesKVI4NZCf-nkektASWMBGNqtvhy_70hJVhRmrFGxb2JwI0wbVMUiS53hxpXAiv8=w1280",
       "promo_summary": "PROMO TERBARU | GRATIS: SHGB, AJB, DAN UWTO KHUSUS KPR | Promo & Harga Bisa Berubah Sewaktu-waktu, Cek Sesering Mungkin!",
       "promo_details": [
         "PROMO TERBARU",
@@ -495,7 +495,7 @@ const RENGGALI_DATA = {
       "project_name": "Cluster Orange",
       "location": "Tembesi",
       "project_url": "https://sites.google.com/view/clusterorange/home",
-      "image_url": "https://sites.google.com/sitesv-images-rt/APXyLQdn-VTFJ-i5OQh99c3Ezla3LyXk_k9nQnUgOJXIdLfj6PS8sLgP_e4ZuaqYs7mfENjdIRmP8JATdX954qbMSIW5T3kZINwiACTDnw3ejPHwLUECaCZLv-rGaqcEzllxqxB3BU2cVoPzLxdm7EZhIlUpN4voo8i2oxm47VmXG3B8VTB-OkLc2sc6uvq3D0BlHeC3aohswIIIC3s_CzHNKMzMnP5zQFAa-QSdpnlF9JA=w1280",
+      "image_url": "https://sites.google.com/sitesv-images-rt/APXyLQfO45wK_2s_EtMTyG1RKVFOT081VvHQ5B90DGWi3xDj23D47jiNUR8pacjKDx_eadktSlJ3yMEWWijpUS01aaXHJaQsz1Cip5IgbMDAlnhzozkYMAihupliQ8i1YCfp4Nt8x7VrCR-llK5bFJtpc6Z9122MWok4h7EyG3n0DJNeHLM14ZzeOJJbTlDKtLqlPwNSNRe6YwF1TLGwy82EUqwnRflOw28xw9kc0vi-UpU=w1280",
       "promo_summary": "PROMO TERBARU | Diskon | Promo Launching | Gratis | SHGB, AJ | : Promo & Harga Bisa Berubah Sewaktu-waktu, Cek Sesering Mungkin!",
       "promo_details": [
         "PROMO TERBARU",
@@ -566,7 +566,7 @@ const RENGGALI_DATA = {
       "project_name": "Citra Renggali Marina",
       "location": "Simp. Basecamp",
       "project_url": "https://sites.google.com/view/citrarenggalimarina/home",
-      "image_url": "https://sites.google.com/sitesv-images-rt/APXyLQf7Qk5siYg0n3L2mU3-IWU8VGMjM0IiA_Y96KoOBvnje6juUBAp5Jkb1pipQz_i5gEUFIxY4O8qJR7AA9RLts4SSu48Y6DvnSfrAWjeDczA6LSzpfrPdcOtD0pJypFbYL_6PczczEW8KArqJbRlhg1mTGllgEq7Qoe9ZIXpWGOWAmpjeMN1BXnq1vPrs1QP0Q4Fp9Wpr7AJfCixciVcyNEVZnrAy_vGEA-pAujNS5U=w1280",
+      "image_url": "https://sites.google.com/sitesv-images-rt/APXyLQdoCEabcg_xQtL1HA7seacqOEtVX2t3lLBrTvq5yUCI73xcthvoZRyombNKSJxEXU5fAZflKXJxXwCw33kC4tLLutLauV0CHIvyXDEA6U_nsdmbVaBeg10ijIdza3R34bLsvk44yahaqovA0TeFOhZSOptb8THRIp_QpaqeXAJ_-s4U2AUHI7GLRcWWvZ94qISml366qqLUhVH5d1j3XKyq7sjfQ7ZQqW0E7E8fbtw=w1280",
       "promo_summary": "PROMO TERBARU | Diskon | Gratis | : SHGB, AJB, BPHTB,  UWTO | : Promo & Harga Bisa Berubah Sewaktu-waktu, Cek Sesering Mungkin!",
       "promo_details": [
         "PROMO TERBARU",
@@ -617,7 +617,7 @@ const RENGGALI_DATA = {
         {
           "title": "Perumahan Renggali Grup Batam",
           "video_id": "6ljiHk5-39Y",
-          "embed_url": "https://www.youtube.com/embed/6ljiHk5-39Y?embed_config=%7B%22enc%22:%22AR6je-mUPUBHpUVpGgII2R1J-HL6U8oJ-TAfccm0ArxDKXFwdooS5zgIrBQFJTg85LPgz3uOPvjOChLsB0BvJZUsPCjigJ7e2ddHvk3K1JV5OlNdhFbN4X81VJ72GWiW1WmhgLdllTOu31dxMevQTDZgb4p5OLRpv6vSMqMEneE6t54H-XwVjBAPBH1kc8OpOv9N3WWnQi5FSK8Ltic-7Bxm6olA-nDldFKDHFGm1sQJj05o6ew7KwV-1asiEiVumLGw0s5gEjTl0OHtfWwUYiUPeq51Ptz4JTCjOT1Wzpvc4tOdxLXhRepv-88cmSW-9gsDI0S10QlHBtYalNYl8ilXzfN02-TuUNnWGkCGLIvEOTU%3D%22%7D&enablejsapi=1&errorlinks=1&origin=https://sites.google.com&vl=1",
+          "embed_url": "https://www.youtube.com/embed/6ljiHk5-39Y?embed_config=%7B%22enc%22:%22AR6je-mYkhjpyF_72HmwmBuJfOr4NuiGg6VIg--F-KBrFMiSG9ydA7sv-gbq0Z-jF_adviPE9MOv5Omt9XMxjfiw38Vxv_i2t8Q8tliQMMhZWcuyQBXO9DRIRVWUoAqdPxQDH-6ADqBJpV9Y8ee_M0OiaGMayjakhBUPGFZmURJK5eFE%22%7D&enablejsapi=1&errorlinks=1&origin=https://sites.google.com&vl=1",
           "watch_url": "https://www.youtube.com/watch?v=6ljiHk5-39Y"
         }
       ],
@@ -652,7 +652,7 @@ const RENGGALI_DATA = {
       "project_name": "Citra Renggali Sakura",
       "location": "Simp. Basecamp",
       "project_url": "https://sites.google.com/view/citra-renggali-sakura/home",
-      "image_url": "https://sites.google.com/sitesv-images-rt/APXyLQfDRBX1tRQjz6fFRUp8I9ei9kubEbLJclnazj0XxqnmzMIrS2i0CO7zKVZOTnTm_S_3d2qdzFkeol4LNaULSpm5deDFsaJ24IMZu7VJXc1mAQKGDXYCzPB2enKJ1Jb-4LxRLTEBXIBNZlRF0wfFqYiIsltG7X785zLwra_qztCqGMohoHXjS0LXAFwELrNPUtB8MnGu45QgGQWM0y7v5Sq1mEysn0DBnOs4UwOhtJs=w1280",
+      "image_url": "https://sites.google.com/sitesv-images-rt/APXyLQeN-k9VmkmO3clQVCNpW0qeQtFKvgZ2U-NcfS2TJe9HCjFp2NFO4lqsQej8V5uvENoetYpVQ3VGC2PUbajZgvJqc7Hh0S_-qZS7gORuxXgZtO1MyLE70BAWrZwGu_CixNLsdhs-8T1qZlv0OVmCdcrlLfuaVVQOyWJuCOkbsYvro-A6Fi2jexIEtL90PQ8dsraxDT3ScaHN8SWCx9t5JYZzZvwbz1d7I-Ns8Iz7bXg=w1280",
       "promo_summary": "PROMO TERBARU | Gratis | : SHGB, | AJB,",
       "promo_details": [
         "PROMO TERBARU",
@@ -684,7 +684,7 @@ const RENGGALI_DATA = {
         {
           "title": "Perumahan Renggali Grup Batam",
           "video_id": "6ljiHk5-39Y",
-          "embed_url": "https://www.youtube.com/embed/6ljiHk5-39Y?embed_config=%7B%22enc%22:%22AR6je-kJIvOltz1SKshVI55MTnA24clnmuec3ZKTjTjXqDILZG6e-R5uizmRRM1DAS3wp34Gku5xjEPoZKEai6IS8LlSqjfw2huZx8uZMp3FzGgwprcML9WVKFwS1PCPKLIUYvp4wqpbMuj3cjTASDxXld0XOcgAXMGVnRSvmN4V8wthgjJxL2siao78PehZ6n8WikqJ44c4M4T8W6FFp13lQOyrytULnUqZouCIPSXt0VMdADTNEUotQeCX7EjVJ2Dh79cODIyXMxe2uU_KCDTL74BVGRI3jT4_8DIDY1Hdxlaf6efCVBcIk79XDFRYwkN7ixgm10FibzdQ9Ydx2CwV0frrnGb7zR954p9ehbwqMPw%3D%22%7D&enablejsapi=1&errorlinks=1&origin=https://sites.google.com&vl=1",
+          "embed_url": "https://www.youtube.com/embed/6ljiHk5-39Y?embed_config=%7B%22enc%22:%22AR6je-n7gPCiU7OrO_AactzE9mxpppCKVPCM6r5VICrTww-_corvVk37-zFPbSpkhWxOD1dTXMkMcCd0VRDQ3DZEb_KPzEDWYw0riOKBlzyXksr4nx4dU-jricCAc2o9IvbJDy6tZ5TOc2sTaDPcJhjfFyYHKFYBB3UPbWcA1bwKWx89%22%7D&enablejsapi=1&errorlinks=1&origin=https://sites.google.com&vl=1",
           "watch_url": "https://www.youtube.com/watch?v=6ljiHk5-39Y"
         }
       ],
@@ -719,7 +719,7 @@ const RENGGALI_DATA = {
       "project_name": "Renggali Asoka",
       "location": "Simp. Basecamp",
       "project_url": "https://sites.google.com/view/renggaliasoka/home",
-      "image_url": "https://sites.google.com/sitesv-images-rt/APXyLQfEmvpoGTI3sLxZZUEz8Ou1GUJWUcqyz5D6XdamA_oQKHAkjtzO7XcyEM8SD8cuQefOJwJN3Z7KDsfmqwDZ7hYzVajY-txPv52gplLJBiDS9kaaHhnJc1CdKPWA8c9gojcPcJJTatz7bF4HdAX0Itmw0kidqd31P8QjBr31aAib-gr2fWYzwk0BNZN_7Cok44_Yrv_pOtQqi9iv1IsC61lyAbhDaYUt_lh3SS15nu8=w1280",
+      "image_url": "https://sites.google.com/sitesv-images-rt/APXyLQeok2SUBDNYb_-G1N9KrVyaOHX0lX05ZLIKVRKTOU2wIb6EkuGssd-uOODh7cNt4IU2-yk8sekx9yPtY4TiO5ubiZl0J2bmn3wnCUYdATe8h9YGjcyqF1n-h21Hkye_CakdmYV_5oXTmFqNLkf-14kD963U5Do_xwECMETrr620FeifOeGp7z6T29wAzazPnvvbRY_h7uRvrmysY7y06c_1MznR_yN35Js-hJDYSVU=w1280",
       "promo_summary": "PROMO TERBARUu | Diskon | Gratis | : SHGB, AJB,  UWTO | : Promo & Harga Bisa Berubah Sewaktu-waktu, Cek Sesering Mungkin!",
       "promo_details": [
         "PROMO TERBARUu",
@@ -752,7 +752,7 @@ const RENGGALI_DATA = {
         {
           "title": "Perumahan Renggali Grup Batam",
           "video_id": "6ljiHk5-39Y",
-          "embed_url": "https://www.youtube.com/embed/6ljiHk5-39Y?embed_config=%7B%22enc%22:%22AR6je-moGKDaqko6ltQs5M9LQ9yR6Wwcdbf-lSuX3efYG7_fTmdM_w2JtJ22hCT_-Sd-F07KO8bLbnSlk-2okUai2-fHFS2cd_iE3Do38OREnLPkF-VkXErKl6sLzfrBBx31JM2kNFrLWEZEqvwt2pliQdwaRIJWb94xVHMxQPH_1Ku4CV94KIoZifqirW6qS8sBBufywXuuSSftKh516SF7-hHfTaE0ijp5R1P8WaYuSS3yef_OhRaz4BAvdEW6QugkyJaKZP_lfKCmPdb_uXuR1dHARXf_X_pwBQNDuj80T4XXs_YGMTPY86I65vCt8ClEuNUpuAfnRvEC6cll9tKpcC6K7rPzmI9axQNzV-yns5s%3D%22%7D&enablejsapi=1&errorlinks=1&origin=https://sites.google.com&vl=1",
+          "embed_url": "https://www.youtube.com/embed/6ljiHk5-39Y?embed_config=%7B%22enc%22:%22AR6je-l69zTUtRrgh0IG9OKIZc935Z9mVNQDQL96hEbHm7OOQbJJO0DIM30lZ3XRzcyV8HP_vU6D3rQSJ1CMX99PGXE2QABmsmpMfRpeHQV-Sk0s0hXbyq9yfRFkT_HVdMVQX_4q_q3ZqVH-F5TpwfhPlqld-QEbD-cSf3zP_po7_7SV%22%7D&enablejsapi=1&errorlinks=1&origin=https://sites.google.com&vl=1",
           "watch_url": "https://www.youtube.com/watch?v=6ljiHk5-39Y"
         }
       ],
@@ -787,7 +787,7 @@ const RENGGALI_DATA = {
       "project_name": "Renggali Fantasy Namsan",
       "location": "Simp. Basecamp",
       "project_url": "https://sites.google.com/view/renggalifantasy/home",
-      "image_url": "https://sites.google.com/sitesv-images-rt/APXyLQe1GIl3b55vTLHe4FQXONF_nTrwohaNlm6VWlOcFZutR4YbAl_aWiizJVDsGm-lMiJ6C2xNuWAwk7-oSa0CWiNIWu5AWoiM52vrBxS5e96k3bH8hRB9odapgD-PPox_MTcubICL30aoe4CLwlOCZGsog_Nyuqnga1GmKPUxriawfVUG82UGyL5ofTOmZLh0XSd6sgrE-Kd5JZzaXOUpN-4uhfhvrS9u7Xon1g=w1280",
+      "image_url": "https://sites.google.com/sitesv-images-rt/APXyLQcq4eZHxqj8PsZ5kszPyxQvYuRJABwgVUx66ghp120pDoV7pQlXiWJ-AEO4SRf8j0CfZNQj1Z4kSkQMv0799lzxOnhmrnfKaNgcnbfc39au4EAQJr-yYxstZFNdDjQwF4tOI-ekUV2qMfTY9jVLp1t33cXbY7L3A2kxwrp_DkDocXV-D7d2nbaKO-Jvsp2IpdReivwG4PV4sWbdHoBE09qA7sHqwqPrv63ehw=w1280",
       "promo_summary": "PROMO TERBARU | Diskon | Gratis | : SHGB, AJB, UWTO, FREE DAPUR & RUANG MAKAN | : Promo & Harga Bisa Berubah Sewaktu-waktu, Cek Sesering Mungkin!",
       "promo_details": [
         "PROMO TERBARU",
@@ -829,7 +829,7 @@ const RENGGALI_DATA = {
         {
           "title": "Rumah Subsidi Batu Aji",
           "video_id": "7zCvCtqLjwY",
-          "embed_url": "https://www.youtube.com/embed/7zCvCtqLjwY?embed_config=%7B%22enc%22:%22AR6je-kkq-6O3h1byTOEf2owuWDPgg2Cwl2xJP5cq63K70E-KcQ13AZ7NL2_oPJN8_zlZBW2pM7-Ai1yBZ8Zy6zK9zK8tKnz2mZGzekF7zL01f8q-m7JwETH5fHj4iNOtEzmeB6ShzSOx9Ll9ihQ3_ei4lqZOV1rBc_vSvLf4ROhUQ7MKkNKzpsYndhhZaOl2YtLbG4xgGCBZOx5hq7ODFp4g6McqszO8Q-e29QYxH_Mc3wSLGpENplJweqzf_N_VEx0Oi7bufCZVgYMu3uRRjsRlap4MxgutFdt-4kGHzsTmv4U4FItxOJMySPwyxZHZ1wmpuzdhxKEAH8CrItIZQNQYQ3An7uTSvK_frWDS4i8HBA%3D%22%7D&enablejsapi=1&errorlinks=1&origin=https://sites.google.com&vl=1",
+          "embed_url": "https://www.youtube.com/embed/7zCvCtqLjwY?embed_config=%7B%22enc%22:%22AR6je-no-3Cy7qLDSgT7RedK-SYw-WmqrRWcSN3fWBhAcj-Ma3fw0F3tG2Poao_6N7mSLgdWXFsaceiWzIDFZOQsYMmXCeLSNP6yCNpEbt1m12oJ04dao0GsqAbiezTQN0-MsnMomnwt3koCQMLO-7qJKlIADCDYJDCivRrm52NXimNA%22%7D&enablejsapi=1&errorlinks=1&origin=https://sites.google.com&vl=1",
           "watch_url": "https://www.youtube.com/watch?v=7zCvCtqLjwY"
         }
       ],
@@ -864,7 +864,7 @@ const RENGGALI_DATA = {
       "project_name": "Perumahaan & Ruko Sumberindo",
       "location": "Tanjung Uncang",
       "project_url": "https://sites.google.com/view/sumberindo/home",
-      "image_url": "https://sites.google.com/sitesv-images-rt/APXyLQdx_FzdiXGt6UtyKX96MMt4fvvGVY0kaxzNAg8NNPJspIP1GecZtlGY3nxHF-lfek1TYcA27w4u38QJVvNZFSiQFUP30Knx8ezMOmlrtqlP42y04cUG7XiWSpcfw4MjcSLXm76WuXT9fInhER2FxMdv4ao13Y4YV-IPF4eQNQ0EYaTLQFL3pk-ogTY3rhFEfNW8RTjNxs436AAliMvDUUCXDKJ7AMM-NF73IrzK=w1280",
+      "image_url": "https://sites.google.com/sitesv-images-rt/APXyLQeP314NJD-dcTW1YBW2ia0q9YJgNTY8SMTxkhtiNvOYTmK80isJvhF7synBkMaZM-K0UgNC389byiuKneEh_ycDvtweK1yK-vDrz6YWaeQadUOM0lgamrawFaCntGPVKt2Ww11VUOoVcdoAYI_MZFmOZygRZShsxbpek-hAv-NHRuksiZnFKOvl5N7PrpKRgN_AZ6Idj5IFKi2xHSTt5uHmjhZkEc_5asE7vgv0=w1280",
       "promo_summary": "FREE REPAIR | Gratis | : SHGB, AJB, | BPHTB | : Promo & Harga Bisa Berubah Sewaktu-waktu, Cek Sesering Mungkin!",
       "promo_details": [
         "FREE REPAIR",
@@ -925,7 +925,7 @@ const RENGGALI_DATA = {
       "project_name": "Renggali Sitalasari",
       "location": "Nongsa",
       "project_url": "https://sites.google.com/view/renggali-sitalasari/home",
-      "image_url": "https://sites.google.com/sitesv-images-rt/APXyLQd9xI8DUnM4fbXh_T-XcV3t9jNWGnYzWeHnOntC5LQKbjK0vGSUbjAfXJTu1I8oKd-u5zXQpJnd7DZ0afKK-yJu6TCe7-qSX5zzLpgv1Z_VxwQelqyL4s8Bjtc9_QYxeTbYpUtGV7fBjrooKc8vYWr0VVMF0-B1aUR4TFKQxdD3i4lHW8-zJE-gmoRs9bRHkaRV7uP_a8DpWa2MYlxUNABXes3oIMyuwynlUsmBJNo=w1280",
+      "image_url": "https://sites.google.com/sitesv-images-rt/APXyLQcK4D2vHuwLHqRWS8pGZGIZaOnE4UncizAjHBgrqH8F0Mv2uX5TsR34lMmyrmzSg-VXZakQ-As6JXJqx0AD3VI45mz_Ubs9S1NcnoyGdcpnWsh4_2TKgHBb7vLw-aWxhq2thrHdq77lcqCfNdUEqKB1moZaGXllfMC0nLY1EaCdXfBuugV_swF7GgW9-KJDhTKo1w2m0jGyWzLdnKUafF0Q21c30Ud5sSe9TW95oOE=w1280",
       "promo_summary": "PROMO TERBARU | GRATIS: AJB, SHGB | Promo & Harga Bisa Berubah Sewaktu-waktu, Cek Sesering Mungkin!",
       "promo_details": [
         "PROMO TERBARU",
@@ -982,7 +982,7 @@ const RENGGALI_DATA = {
       "project_name": "Renggali Nongsa",
       "location": "Nongsa",
       "project_url": "https://sites.google.com/view/renggali-nongsa/home",
-      "image_url": "https://sites.google.com/sitesv-images-rt/APXyLQeH8fKwxcgWXOR7WOSBpm0l32BIYuULaCwvRMb1uPzsLyvhxddfUctpgr1c7Yjx6IfIVhbPjvcgLGXZo4DBA3s5GNr-Ps2XVnTXB1IAdqlLTHMwDRvQz9fChzH7wqA7RRx5LxNlGBtRU8nxtjuk0OgTXIbjxViyxPGfJ0FVY3fgdtwhghF9SrHTut-eUJ5lj34ixzQ_NjrdzXmEeEeB-DBXb5JPxuLexaB1fqodekU=w1280",
+      "image_url": "https://sites.google.com/sitesv-images-rt/APXyLQd_7on938Yge_0uMJ8Mps_VbAClMDWIa3sNJII_HQexZA8OE-gQfA6nogfZJpczqNf9FYR4tSGh_nxI05XYbzKA_Eq01p9XO19_X45V6QOXMdzuXWRMLaRaHVyHcFN01-8kpqKmisV-URvVRnzO4gjIUO-j6GAPKk0v1rVTriBjasCv6abpr58vlmZ9m4tvjEbfcmCddjrnIqKfS3d9Bn9deEO70MMc_fPq8PHy0nQ=w1280",
       "promo_summary": "PROMO TERBARU | Diskon | Gratis | : SHGB, AJB,  BPHTB | : Promo & Harga Bisa Berubah Sewaktu-waktu, Cek Sesering Mungkin!",
       "promo_details": [
         "PROMO TERBARU",
@@ -1034,7 +1034,7 @@ const RENGGALI_DATA = {
       "project_name": "Renggali Khalifa",
       "location": "Batu Besar",
       "project_url": "https://sites.google.com/view/renggalikhalifa/home",
-      "image_url": "https://sites.google.com/sitesv-images-rt/APXyLQe0P-PgZZKAftweW3Ga4UbzruHJdhNfU0sSOjjJVf2arlaMUd1SgwcrogqiCl64aMUGIS8ElUaQyadCFRQty_E1RiwfFDaJScJy2Yr4gzpxvEUGtUV9ZGgfG7oLcQA8K-IPeYE3-z9nbV5yUaml_WA3EaO4ohBiLRY2zFV28aCm7iF96QXeWVblJ8clYhn1avbxvl7iWmso0hmbBW5SbBdMSpvqNY37Oa9i1GkTJ-I=w1280",
+      "image_url": "https://sites.google.com/sitesv-images-rt/APXyLQcjUvb6R2ZLa18mDjhPAb01W2p7EBcKDuDpDHM9W12Pw6cMuNkoNQlCXEBls4BxCOXjZcnNt3ANNR88iSdaJngCSCg-qnzPlQgjLW4YN9Ma7RYuEd3sKNsJOjxhvkqzKTDkiOFRcWzGzySsZK0Rdg_iuCqGuG8CoJmEkyzXzKYrHlKPJ_1UZV_5ptuGJNfIagY_Rfuka5Pe6h4vXnYFB92Nt_cffygEQi41nmtN3ow=w1280",
       "promo_summary": "PROMO TERBARU | Diskon | Gratis | : SHGB, AJB,  BPH | : Promo & Harga Bisa Berubah Sewaktu-waktu, Cek Sesering Mungkin!",
       "promo_details": [
         "PROMO TERBARU",
@@ -1067,7 +1067,7 @@ const RENGGALI_DATA = {
         {
           "title": "Menang Banyak",
           "video_id": "nXcY6qavGro",
-          "embed_url": "https://www.youtube.com/embed/nXcY6qavGro?embed_config=%7B%22enc%22:%22AR6je-kzcXNiz1EIfdYHlQqL1xwUBQEOUN9JG4c_dLKntbWOKvy09qFHuTjA8em7NcO9lkW0XlCXXehW3_RDJy8lgZbXeFkED4e5xCl1HcgTX379urBCmz64ROZgTjX4-A-BjSwN6NjBuy4KEP8oLen_l-bZ3MW-0_ccFxQgF9_VU07lZkM5Z9FnqseE_1ehy-_nakWRD3105hBIzs7WZOrdCt4VcWr_HqVyBGV1LZ49wC1C0fcqgRLf0mC47vYDZv3OQoSqhqv45YuKUOS0SB7pziK-90EhNCdbnxEadwEH0RzNNCqFkQsjlY3Byz5wZr93BmRg_-Wn6YlkLS5CDdyi-qViF_6ZNu_12VIjarvO4MQ%3D%22%7D&enablejsapi=1&errorlinks=1&origin=https://sites.google.com&vl=1",
+          "embed_url": "https://www.youtube.com/embed/nXcY6qavGro?embed_config=%7B%22enc%22:%22AR6je-mYYtkZ7m_fZX_d0ynXLXsh3oTgzobyuTeVMKTOJpGwQaBdapHdIRvXN2KLX-7BlKZaqIYDYEf4Owvv7ZVc4pBN952ByiX9EsiKDYEMcTNbpk-z0yoGDn0RfxlDZEsZlRbluCOIS4sjcvkPDQ92DU7mX1DO0affhHRyCi5USlHf%22%7D&enablejsapi=1&errorlinks=1&origin=https://sites.google.com&vl=1",
           "watch_url": "https://www.youtube.com/watch?v=nXcY6qavGro"
         }
       ],
@@ -1102,7 +1102,7 @@ const RENGGALI_DATA = {
       "project_name": "Renggali Nongsa viory",
       "location": "Nongsa",
       "project_url": "https://sites.google.com/view/renggalinongsaviory/home",
-      "image_url": "https://sites.google.com/sitesv-images-rt/APXyLQf9i0sjaqLMX2V_La2WiGtIte81J-c_v5LxuZIKA51JYcMTdIFvjRi18b4kxZxViKRuVBVDkqcBaqPv9cNzYP51pTB-7tvyuzFb5V-1FexWFAA8S6PaHgREduAuEIXhwOcIT58TFhSVSX9JDaFyrKy4ouwdPahbDJdKI7OYkpfqOpo3ShhArD0XslJjYUwekX5rXS7yT-Pi2DvNVKZqDctbJjuWjMGisYRE=w1280",
+      "image_url": "https://sites.google.com/sitesv-images-rt/APXyLQePBTq7hybN8XZjFTeuZuY9nyKfxLTzJ0dYEDBRCUk9pcau1RdEd66MbIeyXVcIHMHMubcCRDPIX4CV_PMZ9mhJlB_MjG0P97aA0j0KaHGQv07B4YK_K4Hsk0oLyC-7ZNN3zBQlf9BPLU1IiRQE4lLUOQXPRyvplGvUh1Eg9ksuZMdaR-BC5_l52GpcfHYk4px9JOlIyBSj2k5dPiAhAja2l8KksWk4aqEC=w1280",
       "promo_summary": "PROMO TERBARU | FREE | FREE  SMART DOOR LOCK | Gratis | : SHGB, AJB,  BPHTB | : Promo & Harga Bisa Berubah Sewaktu-waktu, Cek Sesering Mungkin!",
       "promo_details": [
         "PROMO TERBARU",
@@ -1164,7 +1164,7 @@ const RENGGALI_DATA = {
       "project_name": "Renggali Visco",
       "location": "Sei Daun - Piayu",
       "project_url": "https://sites.google.com/view/renggalivisco/home",
-      "image_url": "https://sites.google.com/sitesv-images-rt/APXyLQdpjdYgKK76I9qYVfCyX2p0MA8fntBrVyLcHtJeJRL1ZIt0hZFbUA3Oue86eAZ-OjrG56XNSI6ejkzj69q568ZMUXRfZuRQT2AUGY4m4YJJGuIJFmpEI6yRPMXSyUN59cTrEu5NZ1PsKr93fHYwpXSPVxW-gYJIe9-eGhxIA7Myq_pSzde5nBA3fCvzvkRuYymuHqbPD54o8_QWC5DtiXzrYjyJR2324wFho9f_hws=w1280",
+      "image_url": "https://sites.google.com/sitesv-images-rt/APXyLQfeIPQEbqYXoO0UtMcbu-OQFpZLWm04mV3gxi9h6n61TtEVQeMBqdgXG5sCoUrqOlpK3eJHlutS87wdXxb4sNE1Al9Eu1f3iFmWN84x8c8nBWbc7J-qeTpMpNZ3MuZjnYNlIXXIv0X_gzQKVR5fPUl99KNNR0fUuSp2oubwnv4raiMrnujTUhnbUX4-WcoWnCzBH1Rurz-yBYbEmw_oc92ocjek4YC7RIsaBeAWW8c=w1280",
       "promo_summary": "PROMO TERBARU | Diskon | Gratis | : SHGB, AJB Dan ( | BPHTB - Unit Hook) | : Promo & Harga Bisa Berubah Sewaktu-waktu, Cek Sesering Mungkin!",
       "promo_details": [
         "PROMO TERBARU",
@@ -1198,7 +1198,7 @@ const RENGGALI_DATA = {
         {
           "title": "INGAT RUMAH, INGAT RENGGALI",
           "video_id": "uU3lWpaF7PQ",
-          "embed_url": "https://www.youtube.com/embed/uU3lWpaF7PQ?embed_config=%7B%22enc%22:%22AR6je-m6Xyv_n1kWC0PqhDogTN-_tidp59m1xO9HW02RN6zwOVRyvqOzczwr4oCKLkyBRFNQqAjwOc9LHK41ldq71oEcuv-Puz14NWPF7lf1UzxrKyLsmPJRhAWc3veBe72l55vMD7sUiGDVLmAIZEt3_AYR0QtIAGePBbQ0hFDyBtLySmRC7vglDcQEHGox6hL-vozWPdmaaxkHHFE4JJMq_f6h0zMsmd2cNcg2WbY5u-_9zHB1XeymV1UHmw0bRjx85JE4cqZVN8OheZoSbIbKmd1I5TwL3p3Xpkc2TW9CweQg7qkaSX7wMfPsBC1KA6edrB7QYhVTrmFLzAqIcGeXWv_VO24RJiHj5s3WBP08pJU%3D%22%7D&enablejsapi=1&errorlinks=1&origin=https://sites.google.com&vl=1",
+          "embed_url": "https://www.youtube.com/embed/uU3lWpaF7PQ?embed_config=%7B%22enc%22:%22AR6je-m-PiBngSykeA76oZjIFRdxtTscBcB-HSmf0bGh2o7FIadw4oES5-fkoV7YFRkx1ortRbt8yEO59pMO0JIpNnD-2D8fNFvLbEd2qoXLrfpL-8ZoDAW0dg9lMJ0b_uHReahlV58HIvx0dwEllBIDljwxG6aeiEVnnaqxMdRctnoS%22%7D&enablejsapi=1&errorlinks=1&origin=https://sites.google.com&vl=1",
           "watch_url": "https://www.youtube.com/watch?v=uU3lWpaF7PQ"
         }
       ],
@@ -1233,7 +1233,7 @@ const RENGGALI_DATA = {
       "project_name": "Renggali Silimakuta",
       "location": "Putri Hijau",
       "project_url": "https://sites.google.com/view/renggalisilimakuta/home",
-      "image_url": "https://sites.google.com/sitesv-images-rt/APXyLQdHoQfpiRbqvnAOTMP1TLfr6BZF7jFIO9X8z8j7CQNv2iIi5j49P16KDi6qUpoEmn2FkLKtMUc48lqAHHbYynldsfuxrNMRQDgfXuVb7tC2S0AvO_c2EfggrCcNSUNe0FRcY0bfBCf7dFE1Nn7hjZalzQqZSiwtagKMLuBQaNHUYp7rHvPfI_rZzZiLbwgF8BLZKVozI_Kf9pTuD-Xyr4lvMsjnDkMeJAwJOHToDL0=w1280",
+      "image_url": "https://sites.google.com/sitesv-images-rt/APXyLQetmdNBq6vVTmgZQJGg72RBqN68aJ3_zKODgE06moULufw7ENMCtg0GtEJzdRFsA4Ppjd4T6x_Eflr_SE-35-h5col8v7wuaRy_BbiJeyAQ0nHcs_bznt_Q77-YP_9nzYtE379ZCS6jtSOVv8kngo5S6znKAHTklsTKkfehFP5WFltun-IGB3BMgsymEG9yqOJ0GLt565h68KZUCJl6Wml9xtKGldSkrJTr4vreAyQ=w1280",
       "promo_summary": "PROMO TERBARU | GRATIS: AJB, SHGB | Promo & Harga Bisa Berubah Sewaktu-waktu, Cek Sesering Mungkin!",
       "promo_details": [
         "PROMO TERBARU",
@@ -1264,7 +1264,7 @@ const RENGGALI_DATA = {
         {
           "title": "INGAT RUMAH, INGAT RENGGALI",
           "video_id": "wHe2Pdh2DGU",
-          "embed_url": "https://www.youtube.com/embed/wHe2Pdh2DGU?embed_config=%7B%22enc%22:%22AR6je-lgwEYvHqfYt127dmAq2rVWkx-EPNU789Nzn58Kyxw5ffVJAmzvIfkMoszxnoi8aPV11jrWYEe7AIiy-StpxLWMqa4cxtb48Bna03ofJTfQnRSzWYwR775dfrcaF-rV5ZpLRNlvwkN6LeNs1DiG45Tkolwo8BHjG0B1pziLumCWwWwNPFGwyCWgdv_dtcUhZmxw15KvMuSjVc-ZG7_jXflBonohqnZiLvN3MXBmTBMtRP321dg7KWi7XV42CAi25CKhp3rknEgpKcJpsTgPtc9S2CVJAXxDL6n7r7aNGPUx5WYfaxcQFkZEb8XGtb3JAfsoSP0WV_KKd1H6mt-ZcbqdWlWB1Ja2onaELNVTbBg%3D%22%7D&enablejsapi=1&errorlinks=1&origin=https://sites.google.com&vl=1",
+          "embed_url": "https://www.youtube.com/embed/wHe2Pdh2DGU?embed_config=%7B%22enc%22:%22AR6je-mO3WZ14lDQjEfhEDWMrE9Sy1dWykBfrN0A-WgL4OT-eKKTQrFq_PWV1BMArX7fAwpESvjeN2ygtk86e2lggwbqtJGkTUvt26HdsYF3qPscQ2te08IiWWj9kIb8uP065avutE-RMPywi2IiLl5Qd2njpDRrRcdhz3S7jaVChBUl%22%7D&enablejsapi=1&errorlinks=1&origin=https://sites.google.com&vl=1",
           "watch_url": "https://www.youtube.com/watch?v=wHe2Pdh2DGU"
         }
       ],
